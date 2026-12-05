@@ -5,7 +5,7 @@
     "category": "Web Application",
     "description": "技術デモを管理・紹介するポートフォリオサイト",
     "techStack": ["React", "TypeScript", "Vite"],
-    "status": "In Progress",
+    "status": "Done",
     "url": ""
   },
   {
