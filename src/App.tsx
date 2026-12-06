@@ -51,14 +51,6 @@ function App() {
 			alt="list"
 			/>
 
-
-
-
-
-
-
-
-
 		<p>Development Portfolio</p>
 
 		<h2>Demo List</h2>
@@ -66,6 +58,12 @@ function App() {
 			<div className="demo-grid">
 				{demos.map((demo) => (
 				<section className="demo-card" key={demo.id}>
+					{demo.url && (
+						<a href={demo.url} target="_blank" rel="noopener noreferrer">
+							View Demo
+						</a>
+					)}
+
 					<h3>{demo.id}. {demo.title}</h3>
 
 					<p>{demo.description}</p>

@@ -15,6 +15,6 @@
     "description": "アンケート入力・検証システム",
     "techStack": ["React", "TypeScript"],
     "status": "Planned",
-    "url": ""
+    "url": "https://example.com"
   }
 ]
