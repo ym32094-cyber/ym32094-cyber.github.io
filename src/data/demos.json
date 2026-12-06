@@ -14,7 +14,7 @@
     "category": "Web Application",
     "description": "アンケート入力・検証システム",
     "techStack": ["React", "TypeScript"],
-    "status": "In Progress",
+    "status": "Done",
     "url": "https://ym32094-cyber.github.io/01_SurveySystem/?utm_source=chatgpt.com"
   }
 ]
