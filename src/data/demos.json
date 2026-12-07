@@ -16,5 +16,14 @@
     "techStack": ["React", "TypeScript"],
     "status": "Done",
     "url": "https://ym32094-cyber.github.io/01_SurveySystem/?utm_source=chatgpt.com"
+  },
+  {
+    "id": "02",
+    "title": "請求書発行業務アプリケーション",
+    "category": "Business System",
+    "description": "Excel VBAとSeleniumを活用し、データ加工・請求書生成・Web連携・処理結果の検証までを一元化した業務システム",
+    "techStack": ["Excel VBA", "Selenium", "PowerShell"],
+    "status": "Done",
+    "url": "/files/InvoiceAppPortfolio.pdf"
   }
 ]
